@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms challenge</title>
+    <link href="style.css" rel="stylesheet" />
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+    <h1>We want your feedback!</h1>
+
+    <p>
+      We're very excited that you visited the
+      <a href="#">little house in the woods</a>, and we want to hear what you
+      thought of it! Please fill in the below sections. You don't need to
+      provide your name or contact details, but if you do, we'll enter you into
+      a <a href="#">prize draw</a> where you'll have a chance to win prizes.
+    </p>
+    <img
+      src="https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg"
+      alt=""
+    />
+    <h2>Facilities</h2>
+    <form action="">
+      <fieldset>
+        <legend>Was the porridge</legend>
+        <input
+          type="radio"
+          name="temperature"
+          id="tempChoice1"
+          value="tooHot"
+          checked
+        />
+        <label for="tempChoice1">Too Hot?</label>
+        <input
+          type="radio"
+          name="temperature"
+          id="tempChoice2"
+          value="tooCold"
+        />
+        <label for="tempChoice2">Too Cold?</label>
+        <input
+          type="radio"
+          name="temperature"
+          id="tempChoice3"
+          value="justRight"
+        />
+        <label for="tempChoice3">Just Right?</label>
+      </fieldset>
+      <fieldset>
+        <legend>Were the beds</legend>
+        <input
+          type="radio"
+          name="firmness"
+          id="firmChoice1"
+          value="tooHard"
+          checked
+        />
+        <label for="firmChoice1">Too Hard?</label>
+        <input type="radio" name="firmness" id="firmChoice2" value="tooSoft" />
+        <label for="firmChoice2">Too soft?</label>
+        <input
+          type="radio"
+          name="firmness"
+          id="firmChoice3"
+          value="justRight"
+        />
+        <label for="firmChoice3">Just right?</label>
+      </fieldset>
+      <fieldset>
+        <legend>Describe the chairs (select all you agree with)</legend>
+        <input type="checkbox" name="chair" id="chairChoice1" value="comfy" />
+        <label for="chairChoice1">Comfy</label>
+        <input
+          type="checkbox"
+          name="chair"
+          id="chairChoice2"
+          value="luxurious"
+        />
+        <label for="chairChoice2">Luxurious</label>
+        <input type="checkbox" name="chair" id="chairChoice3" value="hitech" />
+        <label for="chairChoice3">Hi-tech</label>
+        <input type="checkbox" name="chair" id="chairChoice4" value="pretty" />
+        <label for="chairChoice4">Pretty</label>
+        <input
+          type="checkbox"
+          name="chair"
+          id="chairChoice5"
+          value="majestic"
+        />
+        <label for="chairChoice5">Majestic</label>
+      </fieldset>
+      <h2>About your hosts</h2>
+      <label for="bearChoice">Who's your favorite bear?</label>
+      <select name="favBear" id="bearChoice">
+        <option value="papaBear">Papa bear</option>
+        <option value="mamaBear">Mama bear</option>
+        <option value="junior">Junior</option>
+        <option value="dozer">Dozer</option>
+      </select>
+      <br />
+      <label for="greetingChoice">Which greeting do you prefer?</label>
+      <select name="greeting" id="greetingChoice">
+        <option value="wave">Wave</option>
+        <option value="friendlyGreeting">Friendly greeting</option>
+        <option value="growl">Growl</option>
+        <option value="clawMarksIn">Claw marks in</option>
+      </select>
+      <h2>Any other feedback?</h2>
+      <label for="comments">Give us your comments</label>
+      <textarea name="comments" id="comments"></textarea>
+      <h2>Your details</h2>
+      <label for="name">Name</label>
+      <input type="text" name="name" id="name" />
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" />
+      <label for="tel">Phone</label>
+      <input type="tel" name="tel" id="tel" />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
