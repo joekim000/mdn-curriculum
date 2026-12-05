@@ -1,23 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Number Guessing Game</title>
+    <title>Number guessing game</title>
   </head>
-  <body>
-    <h1>Number Guessing Game</h1>
-    <p>Please enjoy this implementation of a classic guess the number game.</p>
-    <p>Please enter a guess between 1-100.</p>
-    <form>
-      <label for="guess">Your guess:</label>
-      <input type="text" id="guess" />
-      <button type="submit">Submit</button>
-    </form>
 
-    <section class="results">
+  <body>
+    <header>
+      <h1>Number guessing game</h1>
+      <p>
+        We have selected a random number between 1 and 100. See if you can guess
+        it in 10 turns or fewer. We'll tell you if your guess was too high or
+        too low.
+      </p>
+    </header>
+
+    <section class="form">
+      <label for="guessField">Enter a guess: </label>
+      <input
+        type="number"
+        min="1"
+        max="100"
+        required
+        id="guessField"
+        class="guessField"
+      />
+      <input type="submit" value="Submit guess" class="guessSubmit" />
+    </section>
+
+    <section class="resultParas">
       <p class="guesses"></p>
-      <p class="lastResults"></p>
+      <p class="lastResult"></p>
       <p class="lowOrHi"></p>
     </section>
   </body>
